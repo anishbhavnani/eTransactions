@@ -4,9 +4,6 @@
 
 **Full-stack Java/Angular application demonstrating production-ready deployment architecture** - Spring Boot backend packaged with Angular frontend as a single deployable artifact (JAR/WAR).
 
-## 🏷️ Functional Area
-**Enterprise Application Development | Full-Stack Deployment | DevOps & CI/CD**
-
 ## 🛠️ Technical Competencies Demonstrated
 
 | Category | Technologies & Skills |
